@@ -1,0 +1,40 @@
+Profile Management Backend (FastAPI + MySQL)
+
+This is the backend API for the Profile Management App, providing:
+
+--> User Signup
+
+--> User Login (JWT Authentication)
+
+--> Fetch Logged-in User Profile
+
+--> Update User Profile
+
+Built with FastAPI, SQLAlchemy, MySQL, and JWT.
+
+📌 Features
+🔐 Authentication
+
+--> Secure password hashing using bcrypt
+
+--> JWT-based login (access token)
+
+--> Protected routes requiring valid token
+
+User Features
+
+--> Create account
+
+--> Login & receive JWT
+
+--> Get current user profile
+
+--> Update profile (name, bio)
+
+🛢 Database
+
+--> MySQL + SQLAlchemy ORM
+
+--> Auto table creation on startup
+
+--> Updated-at timestamps
